@@ -1,3 +1,50 @@
+## [1.5.2](https://github.com/Randsw/k8s-operator-CascadeDeployment/compare/1.5.1...1.5.2) (2026-12-22)
+
+
+### 🛠 Fixes
+
+* **deps:** align k8s.io modules at v0.38.0 ([4ca14da](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/4ca14dae6c17cd62f34e8e80a6299b6f060654a1))
+
+
+### Other
+
+* Bump golang version in gh actions ([fcd7700](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/fcd7700265ccadcb142299f0e00066c092962d89))
+* **deps:** bump docker/login-action from 4.6.0 to 4.7.0 ([1aed1c2](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/1aed1c2572d5753ca0c88ab63db5563e0c79d7b9))
+* **deps:** bump docker/login-action from 4.7.0 to 4.8.0 ([a90b36c](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/a90b36c093e8d740ad756f015ba6f04fdd5e5fd1))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.32.1 to 2.32.2 ([5f9f805](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/5f9f805c97e3d969af6c0577eaf457c0e3362fbf))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.32.2 to 2.33.0 ([3c9bfac](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/3c9bfac789ccd8542a632f27b60839073312f71b))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.33.0 to 2.33.1 ([d751a1e](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/d751a1e0f3987fe90cd151e10a40902f33bfc819))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.33.1 to 2.34.0 ([9e18d0c](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/9e18d0cf0319fc2af74ea55b5e3ef911ca96a5d3))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.34.0 to 2.35.0 ([005e400](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/005e400eda11417ff83a1fef57ea28ca3464b099))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.35.0 to 2.36.0 ([36fdf40](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/36fdf40db61ff5eddfd97f7847b93be6abe633b4))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.36.0 to 2.37.0 ([e615d57](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/e615d571e3986da704e4a6a052bdf238e392afbc))
+* **deps:** bump github.com/onsi/ginkgo/v2 from 2.37.0 to 2.39.0 ([8578fb9](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/8578fb9ded2014311b3e661a362d1c27c1e919ac))
+* **deps:** bump github.com/onsi/gomega from 1.42.1 to 1.43.0 ([a7bd687](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/a7bd68725976bcf5847c3153d018840ddad7c37b))
+* **deps:** bump github.com/onsi/gomega from 1.43.0 to 1.43.1 ([32204af](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/32204af534c67d83ac2499f64b666c194f90edff))
+* **deps:** bump github.com/onsi/gomega from 1.43.1 to 1.44.0 ([0398fbf](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/0398fbf2de135d4cb6fcb0a999cdac1f462d5d6c))
+* **deps:** bump github.com/onsi/gomega from 1.44.0 to 1.45.0 ([5f0acc6](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/5f0acc67de30b552fa2a66ac9b849e8a079a018f))
+* **deps:** bump github.com/onsi/gomega from 1.45.0 to 1.47.0 ([4d751a1](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/4d751a13c378b4420d28b82120825db1128c0ad0))
+* **deps:** bump github.com/prometheus/client_golang ([c28cbe3](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/c28cbe38729d8ad952344348a203b3e76c5c2bda))
+* **deps:** bump golang from 1.26 to 1.27 ([b070310](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/b070310ffb9830858efbbb48684c7f4dad69f275))
+* **deps:** bump helm/chart-releaser-action from 1.7.0 to 1.8.0 ([9f9fdf0](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/9f9fdf047a3c0cf5ec42696067c2d9d3fa271bc2))
+* **deps:** bump helm/chart-releaser-action from 1.8.0 to 1.9.0 ([444bf51](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/444bf51f86b91112d914c3fb1a0c9e8115fda22b))
+* **deps:** bump helm/chart-testing-action from 2.8.0 to 2.9.0 ([7391b27](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/7391b27ba98ee5e2be1217073a88e833ae1d7868))
+* **deps:** bump helm/kind-action from 1.14.0 to 1.15.0 ([0e4eac6](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/0e4eac689b6b8214f1a9fb15edc4dd52f048ebd3))
+* **deps:** bump helm/kind-action from 1.15.0 to 1.15.1 ([b96f0a6](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/b96f0a6c5904bef2d19d160ffec8702b79d21b26))
+* **deps:** bump helm/kind-action from 1.15.1 to 1.15.2 ([ae6f8b1](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/ae6f8b1d43a9301be51ac282d1de982b738c7929))
+* **deps:** bump k8s.io/api from 0.36.3 to 0.36.4 ([7c969cf](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/7c969cf9072364e1a1c69d53f9b722c3f32eec1e))
+* **deps:** bump k8s.io/client-go from 0.36.3 to 0.36.4 ([f575e03](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/f575e033f43ff483abec1030e9ce94b05bcdc7ab))
+* **deps:** bump k8s.io/client-go from 0.36.4 to 0.37.0 ([aa3bdaf](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/aa3bdaf0914f75152295e5c29788a8e3eb8d6e3f))
+* **deps:** bump k8s.io/client-go from 0.37.0 to 0.37.1 ([d565671](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/d56567116f2af29d94bd13da36ee0d45615e8d12))
+* **deps:** bump k8s.io/client-go from 0.37.1 to 0.37.2 ([a79fd03](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/a79fd030a16404720fb049038b71f3bba7ba1bda))
+* **deps:** bump k8s.io/client-go from 0.37.2 to 0.37.3 ([25a97ee](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/25a97ee17e7b0804661e6d5dc26baa51033e54c8))
+* **deps:** bump k8s.io/client-go from 0.37.3 to 0.37.4 ([13eb7e1](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/13eb7e1a829ceb4afb159a72b30326a18f3638cd))
+* **deps:** bump k8s.io/client-go from 0.37.4 to 0.38.0 ([4708a5d](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/4708a5d9ef97095675b3d43110407d94dcd8acd7))
+* **deps:** bump sigs.k8s.io/controller-runtime from 0.24.1 to 0.25.0 ([bc0388c](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/bc0388c83177430afdf75cb1f09d24770a6c6e7e))
+* **deps:** bump sigs.k8s.io/controller-runtime from 0.25.0 to 0.25.1 ([6741e83](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/6741e8339192e6d7eb8316ead764ad7eb5153f2b))
+* **deps:** bump sigs.k8s.io/controller-runtime from 0.25.1 to 0.25.2 ([68ff0a0](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/68ff0a08b2ebfe15381b09b961c6711159c97f4e))
+* **deps:** bump sigs.k8s.io/controller-runtime from 0.25.2 to 0.25.3 ([de47eeb](https://github.com/Randsw/k8s-operator-CascadeDeployment/commit/de47eeb26deb0b5a93f280dfbf9db2e5750f781d))
+
 ## [1.5.1](https://github.com/Randsw/k8s-operator-CascadeDeployment/compare/1.5.0...1.5.1) (2026-08-20)
 
 
